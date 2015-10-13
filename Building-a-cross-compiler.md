@@ -1,4 +1,4 @@
-The first thing you must do before building ALEK is to build a cross compiler. Because ALEK is supported on both the Raspberry Pi (`arm-none-eabi`) and x86 (`i686-elf`), you have the option of building one for ARM or x86. *Even if you are building on an x86 host for an x86 target, it is still wise to use a cross compiler to build this project.* Although it should be possible to do so, using your native compiler may land you in some trouble.
+The first thing you must do before building ALEK is to build a cross compiler. Because ALEK is supported on both the Raspberry Pi (`arm-none-eabi`) and x86 (`i686-elf`), you have the option of building one for ARM or x86. **Even if you are building on an x86 host for an x86 target, it is still wise to use a cross compiler to build this project.** Although it should be possible to do so, using your native compiler may land you in some trouble.
 
 The resources for this page all come from http://kunen.org/uC/gnu_tool.html, as it is a great guide for getting started. However, the steps detailed on this page are more up to date, and specific for building this project.
 
