@@ -1,4 +1,3 @@
-#Building for x86
 You must have an [i686-elf compiler](Building-a-cross-compiler) at your disposal.
 
 After you have your toolchain built, the following steps will build the kernel:
