@@ -1,0 +1,3 @@
+Right now, the kernel doesn't do much of anything. However, that will soon change. It only runs on the Raspberry Pi directly, so no virtualization is available for the time being. Because it's difficult and annoying and a hassle to constantly be switching out SD cards, a few clever people have made bootloaders which load the OS over serial. I use [raspbootin](https://github.com/mrvn/raspbootin) for booting over serial, however, plenty of others exist.
+
+However, **there is no *actual* way to install to the SD card. That will hopefully come in the future.** For now, just keep either serial booting in, or copying directly to the SD card.
