@@ -16,3 +16,8 @@ Bochs may glitch up from time to time. However, I have included a `bochs.conf` f
 
 ## Using VirtualBox
 TODO
+
+# Running on a physical machine
+To run on a physical machine: really ask yourself, "why am I doing this?". If you still want to proceed, then by all means, proceed.
+
+You should be able to run ALEK on a physical i386-capable PC. Burn the ISO to your CD using your favorite CD burning software. I have not tried this, but I feel like I should, at least for posterity's sake. Maybe that will come in the future.
